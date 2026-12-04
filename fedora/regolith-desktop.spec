@@ -13,6 +13,7 @@ BuildRequires:  make
 
 Requires:       regolith-desktop-session
 Provides:       regolith-desktop-meta
+Conflicts:      regolith-desktop-meta
 
 %description
 This package specifies the root package from which the Regolith
