@@ -12,6 +12,14 @@ BuildArch:      noarch
 BuildRequires:  make
 
 Requires:       regolith-desktop-session
+Recommends:     gvfs-mtp
+Recommends:     gvfs-gphoto2
+Recommends:     gvfs-afc
+Recommends:     gvfs-smb
+Recommends:     gvfs-archive
+Recommends:     gvfs-afp
+Recommends:     gvfs-nfs
+Recommends:     papers
 Provides:       regolith-desktop-meta
 
 %description
@@ -33,5 +41,5 @@ desktop environment can be installed.
 %config(noreplace) /etc/regolith/version
 
 %changelog
-* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 4.11.0-1
+* Thu Dec 10 2026 Joseph Moon <joemoonmeta@meta.com> - 4.11.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
